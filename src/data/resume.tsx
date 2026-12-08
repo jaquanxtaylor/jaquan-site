@@ -19,9 +19,8 @@ export const DATA = {
     "Software engineer building network automation and large-scale backend systems. Currently at Google.",
   summary:
     "I'm a software engineer with 10+ years building large-scale backend and infrastructure systems. [At Google](/#work), I automate network design, capacity planning and IP address management in C++ for the global backbone and edge networks.\n\nBefore that, I was a technical lead who architected a disaster recovery platform that cut downtime from **8+ hours to under 30 minutes**, led migrations that tripled pipeline throughput with **zero downtime**, and applied machine learning (PyTorch, scikit-learn) to production anomaly detection. I studied computer science at [Georgia Tech](/#education), where I also taught CS outreach programs for high school students.",
-  // Add a photo of yourself as public/avatar.jpg and set this to "/avatar.jpg".
-  // While it's empty, your initials are shown instead.
-  avatarUrl: "",
+  // Profile photo in public/. Set to "" to show your initials instead.
+  avatarUrl: "/avatar.jpg",
   ogImage: "/og_image.png",
   sections: {
     about: { order: 1, enabled: true, heading: "About" },
@@ -125,7 +124,7 @@ export const DATA = {
       badges: [],
       location: "Atlanta, GA",
       title: "Technical Lead & Senior Software Engineer",
-      logoUrl: "",
+      logoUrl: "/logos/jmack.png",
       start: "Oct 2024",
       end: "Aug 2025",
       description:
@@ -161,7 +160,7 @@ export const DATA = {
       badges: [],
       location: "Atlanta, GA",
       title: "Backend Software Engineer – Java & ML",
-      logoUrl: "",
+      logoUrl: "/logos/verdeeco.png",
       start: "May 2014",
       end: "Jan 2018",
       description:
