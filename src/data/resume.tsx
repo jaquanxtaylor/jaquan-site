@@ -155,6 +155,18 @@ export const DATA = {
         "- Built a Java middleware application and end-to-end ETL workflows that moved customer data from Oracle to PostgreSQL with zero downtime.\n- Created a serverless anomaly detection system (AWS Lambda, CloudWatch, PyTorch, scikit-learn) that flagged data drift, latency spikes and resource anomalies during the migration.\n- Wrote Python validation and integrity checks that produced audit-ready reports for compliance teams.",
     },
     {
+      company: "LexisNexis",
+      href: "https://www.lexisnexis.com",
+      badges: ["Contract"],
+      location: "Atlanta, GA",
+      title: "Data Engineer – Python & ETL",
+      logoUrl: "https://www.google.com/s2/favicons?domain=lexisnexis.com&sz=128",
+      start: "Jul 2018",
+      end: "Dec 2018",
+      description:
+        "- Built Python, Pandas and SQL ETL pipelines loading millions of legal and customer records into Oracle and MongoDB, speeding analytics delivery 40%.",
+    },
+    {
       company: "Verdeeco",
       href: "",
       badges: [],
@@ -165,18 +177,6 @@ export const DATA = {
       end: "Jan 2018",
       description:
         "- Designed and built end-to-end backend systems in Java and Spring for smart-grid data processing at utility companies.\n- Increased throughput 30% by optimizing utility data processing for municipal clients.\n- Detected consumption anomalies in smart-meter data with k-NN and other models in Python, Pandas and scikit-learn.",
-    },
-    {
-      company: "LexisNexis",
-      href: "https://www.lexisnexis.com",
-      badges: ["Contract"],
-      location: "Atlanta, GA",
-      title: "Data Engineer – Python & ETL",
-      logoUrl: "https://www.google.com/s2/favicons?domain=lexisnexis.com&sz=128",
-      start: "2013",
-      end: "2015",
-      description:
-        "- Built Python, Pandas and SQL ETL pipelines loading millions of legal and customer records into Oracle and MongoDB, speeding analytics delivery 40%.",
     },
     {
       company: "Microsoft",
