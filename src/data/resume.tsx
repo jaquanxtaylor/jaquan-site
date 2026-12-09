@@ -1,5 +1,5 @@
 import { Icons } from "@/components/icons";
-import { House, FileText } from "lucide-react";
+import { House, FileText, BookOpen } from "lucide-react";
 import { Java } from "@/components/ui/svgs/java";
 import { Python } from "@/components/ui/svgs/python";
 import { Golang } from "@/components/ui/svgs/golang";
@@ -18,7 +18,7 @@ export const DATA = {
   description:
     "Software engineer building network automation and large-scale backend systems. Currently at Google.",
   summary:
-    "I'm a software engineer with 10+ years building large-scale backend and infrastructure systems. [At Google](/#work), I automate network design, capacity planning and IP address management in C++ for the global backbone and edge networks.\n\nBefore that, I was a technical lead who architected a disaster recovery platform that cut downtime from **8+ hours to under 30 minutes**, led migrations that tripled pipeline throughput with **zero downtime**, and applied machine learning (PyTorch, scikit-learn) to production anomaly detection. I studied computer science at [Georgia Tech](/#education), where I also taught CS outreach programs for high school students.",
+    "I'm a software engineer with 10+ years building large-scale backend and infrastructure systems. [At Google](/#work), I automate network design, capacity planning and IP address management in C++ for the global backbone and edge networks.\n\nBefore that, I was a technical lead who architected a disaster recovery platform that cut downtime from **8+ hours to under 30 minutes**, led migrations that tripled pipeline throughput with **zero downtime**, and applied machine learning (PyTorch, scikit-learn) to production anomaly detection. I studied computer science at [Georgia Tech](/#education), where I also taught CS outreach programs for high school students and co-authored a [SIGCSE '14 paper](/#hackathons) on the results.",
   // Profile photo in public/. Set to "" to show your initials instead.
   avatarUrl: "/avatar.jpg",
   ogImage: "/og_image.png",
@@ -33,11 +33,12 @@ export const DATA = {
       heading: "Check out my latest work",
       text: "",
     },
+    // Reuses the template's timeline section for publications
     hackathons: {
-      order: 7, enabled: false,
-      label: "Hackathons",
-      heading: "",
-      text: "",
+      order: 5, enabled: true,
+      label: "Publications",
+      heading: "Research",
+      text: "Peer-reviewed work from my computer science outreach at Georgia Tech.",
     },
     photos: {
       order: 6, enabled: false,
@@ -214,7 +215,23 @@ export const DATA = {
     technologies: string[]; links: { type: string; href: string; icon: React.ReactNode }[];
     image: string; video: string;
   }[],
-  hackathons: [] as {
+  hackathons: [
+    {
+      title: "Project Rise Up 4 CS: Increasing the Number of Black Students Who Pass Advanced Placement CS A",
+      dates: "2014 · SIGCSE '14",
+      location: "B. Ericson, S. Engelman, T. McKlin, J. Taylor · Proceedings of the 45th ACM Technical Symposium on Computer Science Education, Atlanta, GA, pp. 439–444",
+      description:
+        "Describes a program that gave Black high school students in Georgia role models, hands-on learning, competitions and AP CS A webinars. 69% of participants who took the AP Computer Science A exam passed, versus 16% of Black students in Georgia the year before.",
+      image: "https://www.google.com/s2/favicons?domain=acm.org&sz=128",
+      links: [
+        {
+          title: "Read the paper",
+          icon: <BookOpen className="size-3" />,
+          href: "https://doi.org/10.1145/2538862.2538937",
+        },
+      ],
+    },
+  ] as {
     title: string; dates: string; location: string; description: string; image: string;
     win?: string; mlh?: string; links: { title: string; icon: React.ReactNode; href: string }[];
   }[],
